@@ -1,0 +1,52 @@
+{
+  "repositories": [
+    "figment-sock-hunter",
+    "gb-beat",
+    "Dumpmind-ui",
+    "crumbs",
+    "BassCoach",
+    "basscoach2",
+    "Jail",
+    "DizzyGlitch",
+    "Gigglebits",
+    "AgChecker",
+    "gotme",
+    "mailscan-2026",
+    "RKive",
+    "wemote",
+    "marketpiggy",
+    "seth-dashboard",
+    "ClippyCat",
+    "beamng-covet-campette"
+  ],
+  "overrides": {
+    "gb-beat": {
+      "title": "GB Beat",
+      "category": "Music"
+    },
+    "figment-sock-hunter": {
+      "title": "Figment Sock Hunter",
+      "category": "Games"
+    },
+    "BassCoach": {
+      "category": "Music"
+    },
+    "basscoach2": {
+      "title": "BassCoach 2",
+      "category": "Music"
+    },
+    "DizzyGlitch": {
+      "category": "Creative"
+    },
+    "beamng-covet-campette": {
+      "title": "Covet Campette",
+      "category": "Game mods"
+    },
+    "seth-dashboard": {
+      "title": "SCZAHRA Labs",
+      "category": "Portfolio",
+      "description": "A living gallery of my software projects."
+    }
+  },
+  "standalone": []
+}
