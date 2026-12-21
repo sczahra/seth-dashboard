@@ -22,31 +22,173 @@
   "overrides": {
     "gb-beat": {
       "title": "GB Beat",
-      "category": "Music"
+      "category": "Music / visualizer",
+      "description": "Windows audio-reactive visualizer that detects beats and drives an mGBA emulator session with screen effects.",
+      "completion": 60,
+      "rating": 6,
+      "review": "Capture, beat detection and input injection modules exist; setup is manual and machine-specific."
     },
     "figment-sock-hunter": {
-      "title": "Figment Sock Hunter",
-      "category": "Games"
+      "title": "Figment: Sock Hunter",
+      "category": "Browser game",
+      "description": "Procedural pseudo-3D dachshund adventure: collect socks and return them to the basket.",
+      "completion": 65,
+      "rating": 6,
+      "review": "Game loop and procedural sprites are present; enemy AI, hub and rendering improvements remain on the roadmap.",
+      "live": "https://sczahra.github.io/figment-sock-hunter/",
+      "deployment": "GitHub Pages is enabled; this standard URL is not yet browser-tested."
     },
     "BassCoach": {
-      "category": "Music"
+      "category": "Music",
+      "title": "BassCoach",
+      "description": "Bass guitar tuner and MIDI practice web app with microphone pitch detection and a song library.",
+      "completion": 75,
+      "rating": 7,
+      "review": "Separate pitch/MIDI modules, UI, service worker and icons; microphone accuracy and mobile behavior need tests.",
+      "artwork": "https://raw.githubusercontent.com/sczahra/BassCoach/main/icons/icon-512.png",
+      "live": "https://sczahra.github.io/BassCoach/",
+      "deployment": "GitHub Pages is enabled; this standard URL is not yet browser-tested."
     },
     "basscoach2": {
       "title": "BassCoach 2",
-      "category": "Music"
+      "category": "Music",
+      "description": "Alternate build of BassCoach with a bundled practice interface, tuner and MIDI song controls.",
+      "completion": 70,
+      "rating": 7,
+      "review": "Source and bundle are present; relationship to the first version and offline behavior need review.",
+      "artwork": "https://raw.githubusercontent.com/sczahra/basscoach2/main/icons/icon-512.png",
+      "live": "https://sczahra.github.io/basscoach2/",
+      "deployment": "GitHub Pages is enabled; this standard URL is not yet browser-tested."
     },
     "DizzyGlitch": {
-      "category": "Creative"
+      "category": "Creative video",
+      "title": "DizzyGlitch",
+      "description": "Retro CRT channel surfer with VHS effects, presets, automatic channel changes and public archive clip discovery.",
+      "completion": 65,
+      "rating": 7,
+      "review": "README identifies a prototype; clip reliability, import/export and more advanced rendering are unfinished.",
+      "live": "https://sczahra.github.io/DizzyGlitch/",
+      "deployment": "GitHub Pages is enabled; this standard URL is not yet browser-tested."
     },
     "beamng-covet-campette": {
       "title": "Covet Campette",
-      "category": "Game mods"
+      "category": "Game mod planning",
+      "description": "Engineering and feasibility documentation for a compact Covet-based Class C motorhome in BeamNG.drive.",
+      "completion": 20,
+      "rating": 6,
+      "review": "Feasibility and design milestone complete; technical implementation and in-game testing have not started."
     },
     "seth-dashboard": {
       "title": "SCZAHRA Labs",
       "category": "Portfolio",
-      "description": "A living gallery of my software projects."
+      "description": "Responsive project gallery that discovers public GitHub repositories and tracks app links, ratings and completion.",
+      "completion": 65,
+      "rating": 7,
+      "review": "Live gallery and GitHub sync visually verified; hosting discovery, automatic screenshots and private administration remain.",
+      "live": "https://seth-dashboard.sczahra-bcb.workers.dev/",
+      "deployment": "Cloudflare Worker; live gallery verified Dec 21, 2026."
+    },
+    "Dumpmind-ui": {
+      "title": "DumpMind UI",
+      "category": "Productivity",
+      "description": "Personal life-wiki interface for notes, topics, daily digests and quick brain dumps backed by a GitHub repository.",
+      "completion": 55,
+      "rating": 5,
+      "review": "Editor and import UI exist; authentication and end-to-end data handling need validation.",
+      "live": "https://sczahra.github.io/Dumpmind-ui/",
+      "deployment": "GitHub Pages is enabled; this standard URL is not yet browser-tested."
+    },
+    "crumbs": {
+      "title": "Crumbs / Ironhold",
+      "category": "Browser game",
+      "description": "Third-person prison-yard simulation with movement, interactions and a timed survival loop.",
+      "completion": 50,
+      "rating": 5,
+      "review": "Current HTML describes Ironhold; README describes a driving game. Resolve documentation and test gameplay."
+    },
+    "Jail": {
+      "title": "Jail",
+      "category": "Browser game",
+      "description": "Small jail simulation with selectable inmates and keyboard/touch movement controls.",
+      "completion": 40,
+      "rating": 4,
+      "review": "Basic HTML, game script and styles exist; sparse documentation and gameplay depth remain open."
+    },
+    "Gigglebits": {
+      "title": "Gigglebits",
+      "category": "Virtual pet",
+      "description": "Installable virtual companion with animated character sprites, appearance settings and behaviors.",
+      "completion": 75,
+      "rating": 7,
+      "review": "Sprite assets, preferences interface, manifest and service worker exist; behavior and installability need runtime testing.",
+      "artwork": "https://raw.githubusercontent.com/sczahra/Gigglebits/main/icon-512.png",
+      "live": "https://sczahra.github.io/Gigglebits/",
+      "deployment": "GitHub Pages is enabled; this standard URL is not yet browser-tested."
+    },
+    "AgChecker": {
+      "title": "AG Checker",
+      "category": "Food information",
+      "description": "Barcode and product-search tool that flags potential alpha-gal ingredient concerns using public food data and rules.",
+      "completion": 80,
+      "rating": 8,
+      "review": "Version history, rules, cache and offline shell exist; camera scanning is experimental. Not a medical safety guarantee.",
+      "artwork": "https://raw.githubusercontent.com/sczahra/AgChecker/main/icons/icon-512.png",
+      "live": "https://agchecker.netlify.app/",
+      "deployment": "Netlify URL documented in README; availability not checked."
+    },
+    "gotme": {
+      "title": "gotme",
+      "category": "Social utility",
+      "description": "Experimental Instagram Reel link analyzer that summarizes available public context and suggests possible replies.",
+      "completion": 60,
+      "rating": 6,
+      "review": "Frontend and serverless handlers exist; public metadata limits prevent reliable video or audio analysis.",
+      "live": "https://gotme-nine.vercel.app",
+      "deployment": "Repository homepage; availability not checked."
+    },
+    "mailscan-2026": {
+      "title": "MailScan 2026",
+      "category": "Desktop utility",
+      "description": "Local-first Windows desktop workflow for scanned mail review, OCR documents, prioritization and document exports.",
+      "completion": 70,
+      "rating": 7,
+      "review": "Substantial UI and analysis modules exist; packaging and complete workflow tests remain unverified."
+    },
+    "RKive": {
+      "title": "RKive",
+      "category": "Media browser",
+      "description": "Internet Archive video browser with a retro interface, search, filters, favorites, playlists and watch history.",
+      "completion": 70,
+      "rating": 7,
+      "review": "Client-side search and local library features are present; playback reliability and accessibility need testing."
+    },
+    "wemote": {
+      "title": "WEMOTE",
+      "category": "Smart home",
+      "description": "Remote Wemo device controller with pet-feeder and light-timer modes plus a Windows bridge.",
+      "completion": 75,
+      "rating": 7,
+      "review": "Versioned bridge, schedules and PWA front end exist; cross-network reliability and security need validation.",
+      "deployment": "Cloudflare Pages deployment instructions exist; public URL not confirmed."
+    },
+    "marketpiggy": {
+      "title": "MarketPiggy",
+      "category": "Simulation",
+      "description": "Local-only cryptocurrency paper-trading simulator with a public market-data scanner, SQLite broker and baseline strategy.",
+      "completion": 75,
+      "rating": 8,
+      "review": "Documented milestones and four test modules exist; tests were not run for this audit. No real trading."
+    },
+    "ClippyCat": {
+      "title": "ClippyCat",
+      "category": "Windows desktop pet",
+      "description": "Animated Windows desktop companions Marmalade and Merry, with tray controls, preferences, actions, installer and update checks.",
+      "completion": 90,
+      "rating": 9,
+      "review": "Release/installer pipeline and Windows build checks documented; Merry stretch artwork and current runtime testing remain.",
+      "artwork": "https://raw.githubusercontent.com/sczahra/ClippyCat/main/Assets/Icon/ClippyCatAppIcon.png"
     }
   },
-  "standalone": []
+  "standalone": [],
+  "reviewedAt": "2026-12-21"
 }
